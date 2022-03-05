@@ -1,14 +1,14 @@
 OOB Canada - Knowledge Base
 
 * [Legal](Legal)
-   * [Legal Entity](Legal Entity)
-   * [Legal Services](Legal Services)
+   * [Legal Entity](Legal%20Entity)
+   * [Legal Services](Legal%20Services)
    * [Contracts](Contracts)
 * [Financial](Financial)
-* [Business Development](Business Development)
+* [Business Development](Business%20Development)
 * [Marketing](Marketing)
-* [Information Technology](Information Technology)
-* [Human Resources](Human Resources)
-* [Office Management](Office Management)
+* [Information Technology](Information%20Technology)
+* [Human Resources](Human%20Resources)
+* [Office Management](Office%20Management)
 
 
