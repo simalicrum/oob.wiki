@@ -1,5 +1,5 @@
 OOB Canada - Knowledge Base
 
 * [Legal](Legal)
- * Legal Entity
+ ** Legal Entity
 * Business Development
